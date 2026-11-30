@@ -1658,11 +1658,12 @@ new Chart(document.getElementById('ap-cv-mensal'),{type:'bar',data:{labels:AD.la
     return {a,f,r,t};
   }
   const s12=soma(last12);
-  const sAno=soma(AD.months.filter(m=>m.startsWith(anoAtualStr)));
   const sMes=soma(AD.months.filter(m=>m===mesAtualStr));
+  // Gera uma linha por ano encontrado nos resumos, do mais recente ao mais antigo
+  const anos=[...new Set(AD.months.map(m=>m.split('-')[0]))].sort((a,b)=>b-a);
   const rows=[
     {label:'Últ. 12m', d:s12},
-    {label:anoAtualStr+' YTD', d:sAno},
+    ...anos.map(ano=>({label:ano, d:soma(AD.months.filter(m=>m.startsWith(ano)))})),
     {label:AD.labels[AD.labels.length-1], d:sMes},
   ];
   const cell=(v,t)=>{
@@ -1673,9 +1674,9 @@ new Chart(document.getElementById('ap-cv-mensal'),{type:'bar',data:{labels:AD.la
   let html=`<table class="ap-tbl">
 <thead><tr>
   <th style="text-align:left"></th>
-  <th style="color:#7c3aed">Ações</th>
-  <th style="color:#00b4d8">FIIs</th>
-  <th style="color:#22c55e">Renda Fixa</th>
+  <th style="color:var(--text);font-weight:700">Ações</th>
+  <th style="color:var(--text);font-weight:700">FIIs</th>
+  <th style="color:var(--text);font-weight:700">Renda Fixa</th>
   <th>Total</th>
 </tr></thead><tbody>`;
   rows.forEach(row=>{
