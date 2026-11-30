@@ -1658,12 +1658,11 @@ new Chart(document.getElementById('ap-cv-mensal'),{type:'bar',data:{labels:AD.la
     return {a,f,r,t};
   }
   const s12=soma(last12);
+  const sAno=soma(AD.months.filter(m=>m.startsWith(anoAtualStr)));
   const sMes=soma(AD.months.filter(m=>m===mesAtualStr));
-  // Gera uma linha por ano encontrado nos resumos, do mais recente ao mais antigo
-  const anos=[...new Set(AD.months.map(m=>m.split('-')[0]))].sort((a,b)=>b-a);
   const rows=[
     {label:'Últ. 12m', d:s12},
-    ...anos.map(ano=>({label:ano, d:soma(AD.months.filter(m=>m.startsWith(ano)))})),
+    {label:anoAtualStr+' YTD', d:sAno},
     {label:AD.labels[AD.labels.length-1], d:sMes},
   ];
   const cell=(v,t)=>{
@@ -2129,12 +2128,7 @@ Object.keys(yrGroups).sort().forEach(yr=>{
   });
 });
 document.getElementById('ap-tbody').innerHTML=tbodyHtml;
-// Abrir o ano mais recente por padrão
-const lastApYr=Object.keys(yrGroups).sort().pop();
-if(lastApYr){
-  const lastYrRow=document.querySelector(`.ap-tbl .yr-row[data-yr="${lastApYr}"]`);
-  if(lastYrRow){lastYrRow.classList.add('open');document.querySelectorAll(`.ap-tbl .mo-row[data-yr="${lastApYr}"]`).forEach(r=>r.classList.add('visible'));}
-}
+// Todos os anos fechados por padrão ao abrir a aba
 window.toggleApYr=function(yr){
   const yRow=document.querySelector(`.ap-tbl .yr-row[data-yr="${yr}"]`);
   const mRows=document.querySelectorAll(`.ap-tbl .mo-row[data-yr="${yr}"]`);
