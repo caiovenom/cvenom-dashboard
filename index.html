@@ -541,15 +541,14 @@ const ACOES_DPA=[
   {t:'VIVT3', p:32.21, pm:20.04, q:1680.0, v:54112.8, teto:null, ms:7.36, vuc:20.0, s:'', pc:36.4, roe:null, dyp:7.08},
   {t:'KLBN11', p:18.14, pm:18.0, q:5048.0, v:91570.72, teto:null, ms:54.35, vuc:16.67, s:'', pc:23.5, roe:null, dyp:5.75},
   {t:'BBDC3', p:13.69, pm:14.87, q:9428.0, v:129069.32, teto:null, ms:27.32, vuc:13.57, s:'', pc:22.0, roe:null, dyp:9.67},
-  {t:'WEGE3', p:48.90, pm:29.42, q:0.0, v:0.0, teto:null, ms:-25.01, vuc:33.24, s:'', pc:null, roe:null, dyp:null},
-];
+  ];
 const META_FII_MES   = 10000;
 const META_FIIS_ANO  = META_FII_MES*12;
 const META_ACOES_ANO = 30000*12;
 const META_TOTAL_MES = 40000;
 
 // ── DADOS ESTÁTICOS — atualizados planilha 06/12/2026 ──────────────────
-const PMA={'BBAS3':[18.94,-21.1],'BBDC3':[14.55,-10.7],'BBSE3':[25.37,46.6],'CXSE3':[14.03,52.2],'EGIE3':[23.14,11.0],'ISAE4':[20.30,31.2],'ITSA4':[5.05,165.3],'KLBN11':[15.89,9.6],'PETR4':[26.92,63.5],'TAEE11':[28.52,47.2],'VALE3':[48.26,25.8],'VIVT3':[14.31,141.3],'WEGE3':[17.26,192.0]};
+const PMA={'BBAS3':[18.94,-21.1],'BBDC3':[14.55,-10.7],'BBSE3':[25.37,46.6],'CXSE3':[14.03,52.2],'EGIE3':[23.14,11.0],'ISAE4':[20.30,31.2],'ITSA4':[5.05,165.3],'KLBN11':[15.89,9.6],'PETR4':[26.92,63.5],'TAEE11':[28.52,47.2],'VALE3':[48.26,25.8],'VIVT3':[14.31,141.3]};
 const ACOES=[
   {s:'VALE3', p:58.4, pm:62.6,  vuc:63.01,  ms:28.42,  q:2867,  v:167432.8},
   {s:'EGIE3', p:25.8, pm:27.77,  vuc:25.69,  ms:10.85,  q:3907,  v:100800.6},
@@ -561,8 +560,7 @@ const ACOES=[
   {s:'ITSA4', p:13.39, pm:7.97,  vuc:8.82,  ms:-14.12,  q:7754,  v:103826.06},
   {s:'BBDC3', p:13.09, pm:14.53,  vuc:13.57,  ms:33.16,  q:12724,  v:166557.16},
   {s:'KLBN11', p:15.62, pm:18.0,  vuc:16.67,  ms:79.26,  q:5048,  v:78849.76},
-  {s:'WEGE3', p:48.90, pm:29.42,  vuc:33.24,  ms:-25.01,  q:0,  v:0.0},
-  {s:'VIVT3', p:34.54, pm:20.04,  vuc:20.0,  ms:0.12,  q:1680,  v:58027.2},
+    {s:'VIVT3', p:34.54, pm:20.04,  vuc:20.0,  ms:0.12,  q:1680,  v:58027.2},
   {s:'PETR4', p:41.78, pm:30.38,  vuc:29.69,  ms:-9.05,  q:1763,  v:73658.14}
 ];
 const FIIS=[
@@ -611,8 +609,7 @@ const ACOES_SI=[
   {t:'TAEE11', p:45.92, pm:34.77, q:3531.0, v:162143.52, teto:47.33, ms:3.07, vuc:37.59, s:'Elétrico', pc:37.1, roe:null, dyp:7.53},
   {t:'PETR4', p:58.53, pm:30.38, q:1763.0, v:103188.39, teto:38.0, ms:-35.08, vuc:29.69, s:'Petróleo', pc:null, roe:null, dyp:null},
   {t:'CXSE3', p:21.15, pm:15.28, q:11651.0, v:246418.65, teto:18.7, ms:-11.58, vuc:17.83, s:'Seguridade', pc:20.75, roe:null, dyp:6.68},
-  {t:'WEGE3', p:48.90, pm:29.42, q:0.0, v:0.0, teto:37.0, ms:-25.01, vuc:33.24, s:'Bens Ind.', pc:null, roe:null, dyp:null},
-  {t:'BBSE3', p:41.75, pm:32.22, q:5639.0, v:235428.25, teto:35.5, ms:-14.97, vuc:34.01, s:'Seguridade', pc:36.0, roe:null, dyp:10.82},
+    {t:'BBSE3', p:41.75, pm:32.22, q:5639.0, v:235428.25, teto:35.5, ms:-14.97, vuc:34.01, s:'Seguridade', pc:36.0, roe:null, dyp:10.82},
   {t:'BBDC3', p:13.69, pm:14.87, q:9428.0, v:129069.32, teto:17.43, ms:27.32, vuc:13.57, s:'Bancos', pc:22.0, roe:null, dyp:9.67}
 ];
 const ANUAL=[
@@ -766,7 +763,7 @@ const TICKER_MAP = {
   'BVMF:VALE3':'VALE3','VALE3':'VALE3','EGIE3':'EGIE3','TAEE11':'TAEE11',
   'ISAE4':'ISAE4','BBSE3':'BBSE3','CXSE3':'CXSE3','BVMF:BBAS3':'BBAS3',
   'BBAS3':'BBAS3','ITSA4':'ITSA4','SAPR4':'SAPR4','KLBN11':'KLBN11',
-  'BVMF:WEGE3':'WEGE3','WEGE3':'WEGE3','BVMF:VIVT3':'VIVT3','VIVT3':'VIVT3',
+  'BVMF:VIVT3':'VIVT3','VIVT3':'VIVT3',
   'PETR4':'PETR4','HODL11':'HODL11','BVMF:BBDC3':'BBDC3','BBDC3':'BBDC3'
 };
 const FII_SET = new Set(['XPML11','PMLL11','BTLG11','TRXF11','HGRU11','MCCI11',
@@ -2204,7 +2201,6 @@ const RENDA_PROJ = {
     {t:'EGIE3',  k:'acao', qc:3250, qf:657, d:1.52,   f:'AGF',w:'acima do teto AGF'},
     {t:'KLBN11', k:'acao', qc:4055, qf:993, d:1.0,    f:'AGF',w:'acima do teto AGF'},
     {t:'VIVT3',  k:'acao', qc:1520, qf:160, d:2.4122, f:'AGF'},
-    {t:'WEGE3',  k:'acao', qc:0,    qf:0,   d:0.7599, f:'AGF',w:'vendida 03/12'},
     {t:'TRXF11', k:'fii',  qc:680,  qf:245, d:11.16,  f:'guid',w:'cobertura 68%'},
     {t:'RECR11', k:'fii',  qc:594,  qf:163, d:12.07,  f:'med6m',w:'2 CRIs repactuacao'},
     {t:'PMLL11', k:'fii',  qc:612,  qf:48,  d:12.31,  f:'med3m'},
