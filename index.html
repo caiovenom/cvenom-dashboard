@@ -547,38 +547,38 @@ const META_FIIS_ANO  = META_FII_MES*12;
 const META_ACOES_ANO = 30000*12;
 const META_TOTAL_MES = 40000;
 
-// ── DADOS ESTÁTICOS — atualizados aporte 14/12/2026 ──────────────────
+// ── DADOS ESTÁTICOS — atualizados planilha 14/12/2026 ──────────────────
 const PMA={'BBAS3':[17.90,-12.7],'BBDC3':[14.25,-11.6],'BBSE3':[24.19,45.3],'CXSE3':[13.74,35.4],'EGIE3':[24.87,1.1],'ISAE4':[19.80,30.2],'ITSA4':[6.84,86.1],'KLBN11':[16.80,-15.7],'PETR4':[26.00,59.3],'TAEE11':[27.65,39.2],'VALE3':[48.88,17.3],'VIVT3':[14.73,135.6]};
 const ACOES=[
-  {s:'VALE3', p:58.65, pm:62.51,  vuc:56.95,  ms:27.88,  q:2911,  v:170730.15},
-  {s:'EGIE3', p:25.3, pm:27.48,  vuc:25.0,  ms:13.04,  q:4407,  v:111497.1},
-  {s:'TAEE11', p:38.5, pm:34.85,  vuc:39.17,  ms:22.94,  q:3645,  v:140332.5},
-  {s:'ISAE4', p:25.65, pm:23.81,  vuc:25.99,  ms:11.42,  q:6497,  v:166648.05},
-  {s:'BBSE3', p:35.25, pm:32.22,  vuc:34.01,  ms:0.71,  q:5639,  v:198774.75},
-  {s:'CXSE3', p:18.56, pm:15.28,  vuc:17.83,  ms:0.75,  q:11651,  v:216242.56},
-  {s:'BBAS3', p:15.36, pm:21.95,  vuc:16.21,  ms:7.42,  q:11678,  v:179374.08},
-  {s:'ITSA4', p:12.85, pm:7.97,  vuc:8.82,  ms:-10.51,  q:7754,  v:99638.9},
-  {s:'BBDC3', p:12.57, pm:14.31,  vuc:12.43,  ms:38.66,  q:14424,  v:181309.68},
-  {s:'KLBN11', p:14.25, pm:17.72,  vuc:14.05,  ms:96.49,  q:5448,  v:77634.0},
-    {s:'VIVT3', p:34.9, pm:20.04,  vuc:20.0,  ms:-0.92,  q:1680,  v:58632.0},
-  {s:'PETR4', p:39.85, pm:30.38,  vuc:29.69,  ms:-4.64,  q:1763,  v:70255.55}
+  {s:'VALE3', p:56.86, pm:62.51,  vuc:56.95,  ms:31.9,  q:2911,  v:165519.46},
+  {s:'EGIE3', p:25.1, pm:27.54,  vuc:25.0,  ms:13.94,  q:4407,  v:110615.7},
+  {s:'TAEE11', p:38.12, pm:34.85,  vuc:39.17,  ms:24.16,  q:3645,  v:138947.4},
+  {s:'ISAE4', p:25.31, pm:23.82,  vuc:25.99,  ms:12.92,  q:6537,  v:165451.47},
+  {s:'BBSE3', p:35.27, pm:32.22,  vuc:34.01,  ms:0.65,  q:5639,  v:198887.53},
+  {s:'CXSE3', p:18.55, pm:15.28,  vuc:17.83,  ms:0.81,  q:11651,  v:216126.05},
+  {s:'BBAS3', p:15.02, pm:21.95,  vuc:16.21,  ms:9.85,  q:11678,  v:175403.56},
+  {s:'ITSA4', p:12.72, pm:7.97,  vuc:8.82,  ms:-9.59,  q:7754,  v:98630.88},
+  {s:'BBDC3', p:12.46, pm:14.3,  vuc:12.43,  ms:39.89,  q:14424,  v:179723.04},
+  {s:'KLBN11', p:14.03, pm:17.79,  vuc:14.05,  ms:99.57,  q:5448,  v:76435.44},
+    {s:'VIVT3', p:34.71, pm:20.04,  vuc:20.0,  ms:-0.37,  q:1680,  v:58312.8},
+  {s:'PETR4', p:39.84, pm:30.38,  vuc:29.69,  ms:-4.62,  q:1763,  v:70237.92}
 ];
 const FIIS=[
-  {s:'BTHF11', p:7.88, pm:10.12,  vuc:8.38,  ms:14.21,  q:4252,  v:33505.76},
-  {s:'IRIM11', p:54.33, pm:77.95,  vuc:73.4,  ms:49.09,  q:431,  v:23416.23},
-  {s:'PMLL11', p:95.42, pm:102.84,  vuc:99.98,  ms:29.95,  q:660,  v:62977.2},
-  {s:'XPML11', p:86.57, pm:105.12,  vuc:101.39,  ms:32.84,  q:690,  v:59733.3},
-  {s:'VISC11', p:97.75, pm:105.89,  vuc:98.39,  ms:24.81,  q:279,  v:27272.25},
-  {s:'HGLG11', p:139.58, pm:165.35,  vuc:146.72,  ms:16.06,  q:305,  v:42571.9},
-  {s:'BTLG11', p:95.61, pm:102.19,  vuc:98.6,  ms:17.14,  q:712,  v:68074.32},
+  {s:'BTHF11', p:7.82, pm:10.12,  vuc:8.38,  ms:15.09,  q:4252,  v:33250.64},
+  {s:'IRIM11', p:54.23, pm:77.95,  vuc:73.4,  ms:49.36,  q:431,  v:23373.13},
+  {s:'PMLL11', p:95.19, pm:102.84,  vuc:99.98,  ms:30.27,  q:660,  v:62825.4},
+  {s:'XPML11', p:86.7, pm:105.12,  vuc:101.39,  ms:32.64,  q:690,  v:59823.0},
+  {s:'VISC11', p:97.55, pm:105.89,  vuc:98.39,  ms:25.06,  q:279,  v:27216.45},
+  {s:'HGLG11', p:139.24, pm:165.35,  vuc:146.72,  ms:16.35,  q:305,  v:42468.2},
+  {s:'BTLG11', p:95.68, pm:102.19,  vuc:98.6,  ms:17.06,  q:712,  v:68124.16},
   {s:'LVBI11', p:100.48, pm:100.99,  vuc:95.89,  ms:12.46,  q:278,  v:27933.44},
-  {s:'KNRI11', p:147.53, pm:149.73,  vuc:132.78,  ms:9.81,  q:161,  v:23752.33},
-  {s:'HGRU11', p:113.64, pm:121.23,  vuc:112.33,  ms:18.8,  q:436,  v:49547.04},
-  {s:'TRXF11', p:50.08, pm:101.46,  vuc:62.52,  ms:93.69,  q:925,  v:46324.0},
-  {s:'MCCI11', p:86.45, pm:89.17,  vuc:84.71,  ms:11.05,  q:514,  v:44435.3},
-  {s:'VGIP11', p:61.29, pm:81.24,  vuc:62.7,  ms:51.74,  q:806,  v:49399.74},
-  {s:'RECR11', p:62.49, pm:82.72,  vuc:70.52,  ms:44.02,  q:757,  v:47304.93},
-  {s:'PVBI11', p:59.16, pm:80.83,  vuc:72.99,  ms:41.99,  q:86,  v:5087.76}
+  {s:'KNRI11', p:147.04, pm:149.73,  vuc:132.78,  ms:10.17,  q:161,  v:23673.44},
+  {s:'HGRU11', p:113.36, pm:121.23,  vuc:112.33,  ms:19.09,  q:436,  v:49424.96},
+  {s:'TRXF11', p:50.5, pm:101.46,  vuc:62.52,  ms:92.08,  q:925,  v:46712.5},
+  {s:'MCCI11', p:85.23, pm:89.17,  vuc:84.71,  ms:12.64,  q:514,  v:43808.22},
+  {s:'VGIP11', p:61.11, pm:81.24,  vuc:62.7,  ms:52.18,  q:806,  v:49254.66},
+  {s:'RECR11', p:63.43, pm:82.72,  vuc:70.52,  ms:41.89,  q:757,  v:48016.51},
+  {s:'PVBI11', p:59.3, pm:80.83,  vuc:72.99,  ms:41.65,  q:86,  v:5099.8}
 ];
 const FII_SI=[
   {t:'HGLG11',p:157.58,chg:-0.12,dy:8.49,pvp:165.48,teto:165.0,caixa:0,s:'Logístico',cor:'#2563eb'},
@@ -681,16 +681,16 @@ const MENSAIS=[
   {ano:'2026',m:'Set/26',total:25400, fii:6424, acoes:18755,dolar:221,melhor:true},
   {ano:'2026',m:'Out/26',total:6584,  fii:6297, acoes:260,  dolar:27},
   {ano:'2026',m:'Nov/26',total:14209.24, fii:6405, acoes:7800, dolar:4.24},
-  {ano:'2026',m:'Dez/26',total:15051, fii:6800, acoes:8251, dolar:0}
+  {ano:'2026',m:'Dez/26',total:15051, fii:6800.0, acoes:8251.0, dolar:0}
 ];
 const PATRIM_EVOL=[
-  {ano:'2022',v:1020332},{ano:'2023',v:1628115},{ano:'2024',v:2035364},{ano:'2025',v:2779985},{ano:'2026*', v: 3167298.41}
+  {ano:'2022',v:1020332},{ano:'2023',v:1628115},{ano:'2024',v:2035364},{ano:'2025',v:2779985},{ano:'2026*', v: 3147075.97}
 ];
 
 // ── CONSTANTES ───────────────────────────────────────────────────────────────
-let PAT = 3167298.41;
-let CAIO = 2324962.62;
-let FATIMA = 842335.79;
+let PAT = 3147075.97;
+let CAIO = 2306593.29;
+let FATIMA = 840482.68;
 let RF = 532130.0;
 
 // ── ÍNDICES — fechamento do dia (atualizado pelo sync diário) ──────────────
@@ -702,13 +702,13 @@ const INDICES_HOJE = {
     {id:'atv-idiv', label:'IDIV', pontos:12328.08, chgPct:0.00, chgPts:0.00},
   ]
 };
-let CAIXA = 37050.0;
-let ACOES_US = 61106.19;
-let PAT_CRESC_RS  = 387313.41;  // crescimento vs fechamento ano anterior
-let PAT_CRESC_PCT  = 13.9;      // % crescimento vs fechamento ano anterior
+let CAIXA = 26050.0;
+let ACOES_US = 61200.21;
+let PAT_CRESC_RS  = 367090.97;  // crescimento vs fechamento ano anterior
+let PAT_CRESC_PCT  = 13.2;      // % crescimento vs fechamento ano anterior
 let PAT_CRESC_REF = 'jan/26';   // referência do início do período
-let PAT_ULT12M_RS  = 387313.41; // upside últimos 12 meses (dez/25 → dez/26)
-let PAT_ULT12M_PCT  = 13.9;      // % upside últimos 12 meses
+let PAT_ULT12M_RS  = 367090.97; // upside últimos 12 meses (dez/25 → dez/26)
+let PAT_ULT12M_PCT  = 13.2;      // % upside últimos 12 meses
 let PAT_ULT12M_REF = 'dez/25';   // referência dos últimos 12m
 const INSS_F   = 125500;
 const IBMPREV  = 130500;
